@@ -5,3 +5,4 @@ langsmith
 psycopg[binary]
 pymongo
 python-dotenv
+numpy
