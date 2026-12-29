@@ -1,7 +1,5 @@
 # Voice AI agent for repair-visit confirmation (text simulation)
 
-# Voice AI agent for repair-visit confirmation (text simulation)
-
 Calls customers to confirm tomorrow's repair visits, collects details in Hindi or English,
 builds the technician schedule and passes unclear or urgent cases to a human.
 Built with LangGraph, LangChain, Gemini, RAG, PostgreSQL, MongoDB and LangSmith.
